@@ -1,0 +1,6 @@
+{
+  "name": "Bizzy Commerce OS",
+  "description": "Modular, offline-first Commerce Operating System for Retail, Restaurant, Delivery, and Enterprise operations with built-in AI intelligence and hardware integration.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nat-bg: #FDFCFB;
+  --color-nat-sidebar: #F5F2F0;
+  --color-nat-card: #FFFFFF;
+  --color-nat-border: #E8E2DD;
+  --color-nat-muted: #EBE7E4;
+  --color-nat-stone: #D6D0C9;
+  --color-nat-sage: #4A5D4E;
+  --color-nat-sage-hover: #3D4E41;
+  --color-nat-text: #3C3833;
+  --color-nat-heading: #2C2A26;
+  --color-nat-subtext: #8C847C;
+  --color-nat-label: #706860;
+  --color-nat-darklabel: #5A544E;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #FDFCFB;
+    color: #3C3833;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Custom minimal Aphorion Labs inspired scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #D6D0C9;
+    border-radius: 9999px;
+    transition: background 0.2s ease;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #8C847C;
+  }
+
+  /* For dark surfaces / modals */
+  .dark-scrollbar::-webkit-scrollbar-thumb {
+    background: #4A5D4E;
+  }
+
+  .dark-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #3D4E41;
+  }
+
+  /* Hide scrollbars when desired while retaining smooth scroll */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
